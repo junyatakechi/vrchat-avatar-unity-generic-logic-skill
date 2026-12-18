@@ -2,7 +2,7 @@
 name: vrchat-avatar-unity-generic-logic-skill
 description: "文脈: UnityでのVRChatアバターとギミックの制作・アップロードと、VRChatでの動きの確かめ方。種類: 一般的な業務知識。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.4.0"
+  skill-version: "0.5.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "9.0.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -16,7 +16,7 @@ metadata:
 | パッケージの取り込み | アバターやギミックの `.unitypackage` をUnityのプロジェクトに取り込むとき、Unity CLI のバッチモードと Unity の画面のどちらで取り込み、取り込みのあとに何を確かめるか | [package-import.md](references/package-import.md) | — | — |
 | アップロードの準備 | VRChat SDK の Builder でアバターをアップロードするとき、Build & Publish を押す前に何を確かめ、サムネイルをどう撮るか | [upload.md](references/upload.md) | — | — |
 | 生成物の作り直し | ギミックの生成物（コントローラー・アニメーション・プレハブ）をエディタのコードで作り直すとき、Unity の画面とバッチモードのどちらで行い、何を保つか | [asset-rebuild.md](references/asset-rebuild.md) | — | — |
-| 自分を押す板 | アバターに付けたコライダーで、自分のプレイヤーを乗せたり前へ押したりするギミックを作るとき、板をどこに置き、いつ動かし、何で止めるか | [self-push-collider.md](references/self-push-collider.md) | — | — |
+| 自分を押す板 | アバターに付けたコライダーで、自分のプレイヤーを乗せたり、前へ押したり、高く上げたりするギミックを作るとき、板をどこに置き、いつ動かし、何で止めるか | [self-push-collider.md](references/self-push-collider.md) | — | — |
 | Desktop モードでの動きの確かめ方 | AIエージェントが VRChat の Desktop モードでギミックの動きを確かめるとき、どう操作し、何を記録し、どう数えるか | [desktop-test.md](references/desktop-test.md) | — | — |
 
 # 手続きに使う道具
