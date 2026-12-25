@@ -14,7 +14,7 @@ UnityでVRChatアバターにギミックを入れて作り、アップロード
 プロジェクトのフォルダで、Claude Code では `.claude/skills/` に、Codex では `.agents/skills/` にクローンする。
 
 ```bash
-git clone https://github.com/junyatakechi/vrchat-avatar-unity-generic-logic-skill.git .claude/skills/vrchat-avatar-unity-generic-logic-skill
+git clone https://github.com/takechi-labs/vrchat-avatar-unity-generic-logic-skill.git .claude/skills/vrchat-avatar-unity-generic-logic-skill
 ```
 
 ## セットアップ
